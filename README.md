@@ -2,9 +2,9 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/ripple-effect/)
 
-Travelling waves refract a field of dots. Multiple taps interfere and fade independently.
+Expanding waves illuminate a matrix of dark rounded squares.
 
-**Gesture** — Tap the dots or trail a finger across them. Use the circular arrow to reset.
+**Gesture** — Tap or drag over the grid. Use the circular arrow to reset.
 
 A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1583110933940879361). Independent browser implementation, with no embedded reference footage or third-party runtime.
 
